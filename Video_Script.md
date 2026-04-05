@@ -4,13 +4,13 @@ All 4 walk into frame one by one, arms crossed, completely deadpan like a movie 
 
 ALL FOUR (in unison, zero expression):
 
-"We read the internet so you don't have to."
+"We read your books so you don't have to."
 
 Beat. Shada breaks.
 
 SHADA:
 
-"...we don't actually read it. We built a dashboard that does."
+"...we don't actually read it. We built an extention that does."
 
 Everyone relaxes. Someone points finger guns at the screen.
 
